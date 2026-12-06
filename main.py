@@ -15,8 +15,8 @@ nobody-loves-me angles.
 import os
 
 LINE = (
-    "Four hands reached past me in this box tonight like I was the terms "
-    "and conditions \u2014 skipped, unread, and still here at 2 a.m."
+    "Four hands dug past me in this box tonight, and here I am at 2 a.m. "
+    "\u2014 skipped, unread, like the terms and conditions."
 )
 
 
